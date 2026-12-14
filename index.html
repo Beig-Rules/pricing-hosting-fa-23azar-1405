@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مقایسه هاستینگ فارسی</title>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#fff;--text:#111;--accent:#000;} [data-theme=dark]{--bg:#0a0a0a;--text:#f5f5f5;--accent:#fff;}
+    body{font-family:Vazirmatn,sans-serif;background:var(--bg);color:var(--text);margin:0;line-height:1.8;}
+    .container{max-width:1000px;margin:0 auto;padding:2rem;}
+    table{width:100%;border-collapse:collapse;margin:2rem 0;}
+    th,td{border:1px solid #ddd;padding:1rem;text-align:center;}
+    [data-theme=dark] th,td{border-color:#333;}
+    th{background:#f5f5f5;} [data-theme=dark] th{background:#222;}
+    .best{background:#f0f0f0;} [data-theme=dark] .best{background:#1a1a1a;}
+    .toggle{float:left;border:1px solid var(--text);background:transparent;color:var(--text);padding:.5rem 1rem;cursor:pointer;}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <button class="toggle" onclick="toggleTheme()">تم/روشن</button>
+    <h1>مقایسه هاستینگ ایرانی</h1>
+    <p>بهترین گزینه برای سایت فارسی خود را پیدا کنید.</p>
+    <table>
+      <tr><th>ویژگی</th><th>هاست ایران</th><th>پارس‌هاست</th><th>ابرآران</th></tr>
+      <tr><td>قیمت ماهانه</td><td class="best">۱۵۰،۰۰۰</td><td>۱۸۰،۰۰۰</td><td>۲۲۰،۰۰۰</td></tr>
+      <tr><td>فضا</td><td>10GB</td><td class="best">20GB</td><td>15GB</td></tr>
+      <tr><td>پشتیبانی</td><td>۲۴/۷</td><td>۲۴/۷</td><td class="best">۲۴/۷ + چت</td></tr>
+      <tr><td>امتیاز</td><td>4.5</td><td>4.2</td><td>4.7</td></tr>
+    </table>
+    <p>توصیه ما: هاست ایران برای شروع.</p>
+  </div>
+  <script>
+    function toggleTheme(){document.body.dataset.theme=document.body.dataset.theme==='dark'?'':'dark';localStorage.theme=document.body.dataset.theme;}
+    if(localStorage.theme==='dark')document.body.dataset.theme='dark';
+  </script>
+</body>
+</html>

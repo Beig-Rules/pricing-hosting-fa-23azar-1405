@@ -1,2 +1,7 @@
-# pricing-hosting-fa-23azar-1405
-مقایسه قیمت هاستینگ فارسی | One-Page Studio
+# مقایسه قیمت هاستینگ
+
+جدول مقایسه کامل برای هاستینگ‌های ایرانی.
+
+https://beig-rules.github.io/pricing-hosting-fa-23azar-1405/
+
+برچسب: مقایسه قیمت، هاستینگ، فارسی
